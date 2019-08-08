@@ -77,6 +77,6 @@ If the track is on Spotify but Youtube Downloader isn't finding it, here are a f
 ***
 * Track Name: Edits the search track name.
 * Track Artist: Edits the search track artist.
-* Submit Button: Rescanns platforms for the specified track using the newly edited data as an override from auto-detection. See [here](User_Interface#Failure-to-find-Spotify-Track)
+* Submit Button: Rescanns platforms for the specified track using the newly edited data as an override from auto-detection. See [here](User-Interface#Failure-to-find-Spotify-Track)
 * Cancel Button: Cancels the changes and closes the dialog.
 ***
