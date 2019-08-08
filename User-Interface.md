@@ -26,7 +26,7 @@ Basic Rundown:
 * Track Data: Displays basic data about the specified song.
 * Remove Entry: Removes the song entry from the Music List.
 * Trim Audio: Opens the window for trimming the song's audio. [More Here](User-Interface#Track-Audio-Trimmer)
-* Edit Search Data: Opens the window for revising the platform search parameters. [More Here](User-Interface#Search-Track Data-Editor)
+* Edit Search Data: Opens the window for revising the platform search parameters. [More Here](User-Interface#Search-Track-Data-Editor)
 * Play Track Preview: Plays the track preview snippet.
 * Download Track: Starts the download of the specified track.
 * Track Artwork: Displays the track's album artwork.
