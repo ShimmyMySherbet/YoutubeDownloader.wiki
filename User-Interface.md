@@ -25,8 +25,8 @@ Basic Rundown:
 * Platform icons: Displays the platforms YoutubeDownloader has found the specified song on.
 * Track Data: Displays basic data about the specified song.
 * Remove Entry: Removes the song entry from the Music List.
-* Trim Audio: Opens the window for trimming the song's audio. [More Here](User_Interface#Track-Audio-Trimmer)
-* Edit Search Data: Opens the window for revising the platform search parameters. [More Here](User_Interface#Search-Data-Editor)
+* Trim Audio: Opens the window for trimming the song's audio. [More Here](User-Interface#Track-Audio-Trimmer)
+* Edit Search Data: Opens the window for revising the platform search parameters. [More Here](User-Interface#Search-Track Data-Editor)
 * Play Track Preview: Plays the track preview snippet.
 * Download Track: Starts the download of the specified track.
 * Track Artwork: Displays the track's album artwork.
@@ -71,7 +71,7 @@ If the track is on Spotify but Youtube Downloader isn't finding it, here are a f
 * Cancel Button: This will cancel any changes and close the dialog.
 ***
 
-## Track Data
+## Search Track Data Editor
 ![](https://i.ibb.co/JsZsP5m/Track-Data-Diagram.png)
 
 ***
