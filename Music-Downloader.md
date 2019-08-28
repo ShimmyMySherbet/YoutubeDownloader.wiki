@@ -77,7 +77,7 @@ This tool can be used to cut off into/outros from a song on youtube. If you coul
 ***
 * Track Name: Edits the search track name.
 * Track Artist: Edits the search track artist.
-* Submit Button: Rescanns platforms for the specified track using the newly edited data as an override from auto-detection. See [here](User-Interface#Failure-to-find-Spotify-Track)
+* Submit Button: Rescanns platforms for the specified track using the newly edited data as an override from auto-detection. See [here](Music-Downloader#Failure-to-find-Spotify-Track)
 * Cancel Button: Cancels the changes and closes the dialog.
 
 This tool can be rather useful if the song from youtube you are trying to download contains a strange title/special characters. Here, you can see what YoutubeDownloader has attempted to get from the title and edit it. Then, rescan for music if it failed to properly detect that info previously.
