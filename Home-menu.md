@@ -6,3 +6,5 @@ Once YoutubeDownloader is open and ready, you will see a screen like this:
 * Settings: Opens the settings menu.  See [Settings](https://github.com/ShimmyMySherbet/YoutubeDownloader/wiki/settings)
 * Exit: Closes the application (NOTE: This will stop any active downloads)
 
+***
+What to read next: [Music Downloader](Music-Downloader)
