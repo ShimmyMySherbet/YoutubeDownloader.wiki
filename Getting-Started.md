@@ -9,4 +9,4 @@ To use Youtube Downloader to its full extent, you will need a Spotify client ID 
 * To create a Spotify API Application go here, [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/)
 Once you have created a new application, you will be given the app's ID and Secret. Input these into the previous window. Once you have done that, press submit. The window will disappear, and a few seconds later, the main downloader page will show.
 ***
-What to read next: [Home Interface](Home-Interface)
+What to read next: [Home Menu](Home-Menu)
