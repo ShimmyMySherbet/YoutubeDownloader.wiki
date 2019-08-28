@@ -81,5 +81,6 @@ This tool can be used to cut off into/outros from a song on youtube. If you coul
 * Cancel Button: Cancels the changes and closes the dialog.
 
 This tool can be rather useful if the song from youtube you are trying to download contains a strange title/special characters. Here, you can see what YoutubeDownloader has attempted to get from the title and edit it. Then, rescan for music if it failed to properly detect that info previously.
-
 ***
+What to read next: [Settings](Settings)
+*Video downloader documentation coming soon...*
