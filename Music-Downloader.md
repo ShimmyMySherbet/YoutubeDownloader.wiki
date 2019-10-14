@@ -38,7 +38,9 @@ By right-clicking on the track artwork, you can paste an image over it. This is 
 ![](https://i.ibb.co/4NBBrhn/image.png)
 
 ### Downloading
-By default, the result file will be in mp3 format. You can choose to change this in the [https://github.com/ShimmyMySherbet/YoutubeDownloader/wiki/Music-Downloader/Settings](Settings) page. You can choose between MP3, FLAC, and WAV. Album artwork works for both Mp3 and Flac, however it does not work for wav. For most people, Mp3 will be the way to go. It yields the smallest file and is supported by most devices.
+By default, the result file will be in mp3 format. You can choose to change this in the [Settings](https://github.com/ShimmyMySherbet/YoutubeDownloader/wiki/Settings) page. You can choose between MP3, FLAC, and WAV. Album artwork works for both Mp3 and Flac, however, it does not work for wav.
+
+Most people will want mp3, it is typically 128kbps, radio quality. One thing to note though, the audio quality will be lower with mp3, but most people won't notice it. The typical file size for mp3 is 3 - 5 Mb. If you want the greatest audio quality, FLAC is recommended. The file size is significantly larger, but the audio quality is as well. Most people won't need WAV, but it can be useful as assets since it's easier to play in a programmatical environment.
 
 ### Trim Audio
 This tool is mainly useful if the video on youtube contains and intro/outro. If you trim the audio, it will trim the audio during the download progress, so you can change the track's trim as many times as you want before downloading. Something else to note is trimming the track can also help find results on other platforms due to the validation checks Youtube Downloader makes.
