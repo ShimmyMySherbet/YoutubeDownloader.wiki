@@ -9,7 +9,6 @@ For you first time running Youtube Downloader, see [Getting Started](Getting-Sta
 * Downloading Videos (Comming soon)
 * [Settings](Settings)
 
-To view known issues, see [Known Issues](Known-Issues)
 ***
 
 
