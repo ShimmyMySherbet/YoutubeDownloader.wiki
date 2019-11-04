@@ -6,7 +6,6 @@ For you first time running Youtube Downloader, see [Getting Started](Getting-Sta
 * [Getting Started](Getting-Started)
 * [Home Menu](Home-Menu)
 * [Downloading Music](Music-Downloader)
-* Downloading Videos (Comming soon)
 * [Settings](Settings)
 
 ***
